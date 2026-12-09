@@ -51,16 +51,8 @@ Android gets a foreground service and a `SyncIntensity` power profile
 (Full / Reduced / MetadataOnly) rather than syncing unconditionally in
 the background.
 
-**Licensing**
-AGPLv3. The entire codebase — including paid-feature code — stays open
-source through any fork; there is no separate closed or
-source-available tier. Git Sync (a shadow repo tracking every sync
-folder's history as commits) is a paid feature in the sense of an
-officially issued, signed license key plus ongoing support — the
-gating code itself is open and technically forkable, which is an
-accepted consequence of the license, not something being worked
-around. Validated fully offline against a bundled public key, no
-phone-home required.
+**Licence**
+[0BSD](https://github.com/sync-dot-mesh/.github/blob/main/LICENSE).
 
 **Tech stack**
 Rust for the sync engine core (change detection, hashing, delta
